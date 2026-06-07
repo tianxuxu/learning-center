@@ -1,0 +1,39 @@
+# Java / Maven
+backend/target/
+*.class
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+node_modules/
+
+# Playwright
+test-results/
+playwright-report/
+
+# H2 / 数据库文件
+*.mv.db
+*.trace.db
+
+# 日志
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Env / 密钥（绝不入库）
+.env
+*.local
+
+# === 非本项目文件（其他代理产出的「商业化电商 Agent」调研文档，保留在本地但不纳入本仓库）===
+# 本项目文档均为非数字开头（README/ARCHITECTURE/FEATURES/TECH-DECISIONS/DEMO），故按编号前缀忽略
+/[0-9][0-9]-*.md
+/parent_new.md
+/feishu_agent_outline.md
+
+# 注意：scripts/e2e-shots/*.png 为 README/DEMO 展示用截图，必须保留入库（不忽略）
